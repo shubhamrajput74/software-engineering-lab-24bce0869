@@ -47,8 +47,8 @@ The **critical path** is the longest sequence of dependent tasks from project st
 ### 8. Why are four WBS views necessary?
 Each lens answers a different management question: **Product WBS** aligns with system architecture and modules; **Process WBS** aligns with SDLC phases (PM, Requirements, Design, Implementation, Testing, Deployment); **Geographic WBS** plans site/location allocation; and **Role WBS** clarifies functional accountability. Using the same 18 canonical work packages across all four proves scope completeness via the 100% rule.
 
-### 9. Why do your COCOMO (14.65 PM) and PERT (3.03 PM) estimates differ?
-**Basic COCOMO** is a **macro-level, top-down** industry model calibrated on full-scale commercial/institutional software (including formal reviews, organizational overhead, and 5.60 KLOC). **Three-point PERT** is a **micro-level, bottom-up** sum of our 18 scoped academic MVP work packages (66.67 person-days ≈ 3.03 PM). We report both transparently without artificially altering COCOMO constants.
+### 9. Why do your COCOMO (14.65 PM) and PERT (3.33 PM) estimates differ?
+**Basic COCOMO** is a **macro-level, top-down** industry model calibrated on full-scale commercial/institutional software (including formal reviews, organizational overhead, and 5.60 KLOC). **Three-point PERT** is a **micro-level, bottom-up** sum of our 18 scoped academic MVP work packages (66.67 person-days ≈ 3.33 PM). We report both transparently without artificially altering COCOMO constants.
 
 ### 10. What is resource leveling, and how did it affect your solo schedule?
 **Resource leveling** resolves resource overallocations (periods where a single person is scheduled for >100% / >8 hrs/day across parallel tasks). Because `Shubham Rajput` is the sole resource (100% max units), parallel branches (e.g., `WP-02`, `WP-03`, `WP-08`, `WP-11` after `WP-01`/`WP-15`) must be sequenced rather than run simultaneously, extending calendar duration from the dependency-only critical path (~38 days) to the solo-leveled duration (~68 working days).

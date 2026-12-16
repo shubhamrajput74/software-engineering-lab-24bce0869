@@ -130,10 +130,10 @@ All 18 work packages are calculated in [cocomo-pert.xlsx](cocomo-pert.xlsx) (`PE
 - $\sigma = \frac{10 - 4}{6} = \mathbf{1.00\text{ day}}$, $\text{Variance} = \sigma^2 = \mathbf{1.00}$
 
 ### Portfolio PERT Summary
-- **Total Expected Effort:** $\sum T_e = \mathbf{66.67\text{ person-days}}$ (**533.33 hours** $\approx \mathbf{3.03\text{ person-months}}$ at 22 working days/month)
+- **Total Expected Effort:** $\sum T_e = \mathbf{66.67\text{ person-days}}$ (**533.33 hours** $\approx \mathbf{3.33\text{ person-months}}$ at 160 hours/person-month (20 days × 8 hrs))
 - **Portfolio Standard Deviation:** $\sigma_{\text{total}} = \sqrt{\sum \sigma_i^2} = \mathbf{2.03 (critical path; portfolio 2.42)\text{ days}}$
-- **PERT-Equivalent Theoretical Cost (at ₹60,000/month):** $3.03 \times 60,000 = \mathbf{₹1,81,818.18}$
-- **COCOMO vs. PERT Reconciliation:** Top-down COCOMO (14.65 PM) models full commercial/institutional lifecycle overhead for 5.60 KLOC, whereas bottom-up PERT (3.03 PM) sums focused solo MVP work packages.
+- **PERT-Equivalent Theoretical Cost (at ₹60,000/month):** $3.33 \times 60,000 = \mathbf{₹2,00,000.00}$
+- **COCOMO vs. PERT Reconciliation:** Top-down COCOMO (14.65 PM) models full commercial/institutional lifecycle overhead for 5.60 KLOC, whereas bottom-up PERT (3.33 PM) sums focused solo MVP work packages.
 
 ---
 
@@ -141,10 +141,42 @@ All 18 work packages are calculated in [cocomo-pert.xlsx](cocomo-pert.xlsx) (`PE
 
 - **Configuration:** Planned start `2027-01-04`, Standard calendar (8 hrs/day, 5 days/week), single human resource `Shubham Rajput` (100% Max Units).
 - **Milestones (0-day duration):** `MS-1` Requirements & Design Baseline; `MS-2` Sprint 1 Review; `MS-3` Sprint 2 Review; `MS-4` Sprint 3 Review; `MS-5` Final Project Release & Sign-off.
-- **Dependency-Based Critical Path:** `WP-13 → WP-14 → WP-15 → WP-01 → WP-03 → WP-04 → WP-05 → WP-09 → WP-10 → WP-17 → WP-18` (43.00 days if parallel branches ran simultaneously).
+- **Dependency-Based Critical Path:** `WP-13 → WP-14 → WP-15 → WP-01 → WP-03 → WP-04 → WP-05 → WP-09 → WP-16 → WP-17 → WP-18` (44.00 days if parallel branches ran simultaneously).
 - **Solo-Resource Leveling:** Because `Shubham Rajput` cannot work >100% on parallel branches (`WP-02`, `WP-03`, `WP-08`, `WP-11`), leveling sequences parallel tasks to keep daily utilization $\le 100\%$, resulting in a solo-leveled duration of **~67 working days (~3.05 months)**.
 
 ---
+
+
+### Critical Path Schedule Table (Forward & Backward Pass)
+*(Computed in working days from planned start Day 0 = `2027-01-04`; all critical activities have Total Float = `0.00 days`)*
+
+| Sequence | ID | Activity Name | Te (days) | ES | EF | LS | LF | Total Float | $\sigma^2$ |
+|---:|---|---|---:|---:|---:|---:|---:|---:|---:|
+| 1 | `WP-13` | Sprint Planning & Board Tracking | 2.00 | 0.00 | 2.00 | 0.00 | 2.00 | 0.00 | 0.11 |
+| 2 | `WP-14` | Requirements Baseline & Scope Spec | 3.00 | 2.00 | 5.00 | 2.00 | 5.00 | 0.00 | 0.11 |
+| 3 | `WP-15` | System Architecture, ERD & UML Models | 5.33 | 5.00 | 10.33 | 5.00 | 10.33 | 0.00 | 0.44 |
+| 4 | `WP-01` | Equipment Catalog & Lab Room Setup | 3.17 | 10.33 | 13.50 | 10.33 | 13.50 | 0.00 | 0.25 |
+| 5 | `WP-03` | Real-time Slot Calendar UI | 4.33 | 13.50 | 17.83 | 13.50 | 17.83 | 0.00 | 0.44 |
+| 6 | `WP-04` | Booking Submission, Modify & Cancel | 4.17 | 17.83 | 22.00 | 17.83 | 22.00 | 0.00 | 0.25 |
+| 7 | `WP-05` | Atomic Conflict & Cooldown Engine | 6.33 | 22.00 | 28.33 | 22.00 | 28.33 | 0.00 | 1.00 |
+| 8 | `WP-09` | Maintenance Preemption & Cascade | 5.17 | 28.33 | 33.50 | 28.33 | 33.50 | 0.00 | 0.69 |
+| 9 | `WP-16` | Unit & Concurrency Conflict Testing | 4.33 | 33.50 | 37.83 | 33.50 | 37.83 | 0.00 | 0.44 |
+| 10 | `WP-17` | System Integration & UAT Verification | 3.17 | 37.83 | 41.00 | 37.83 | 41.00 | 0.00 | 0.25 |
+| — | `MS-4` | Sprint 3 Review (Milestone) | 0.00 | 41.00 | 41.00 | 41.00 | 41.00 | 0.00 | 0.00 |
+| 11 | `WP-18` | CI/CD Pipeline, Deploy & Lab Docs | 3.00 | 41.00 | 44.00 | 41.00 | 44.00 | 0.00 | 0.11 |
+| — | `MS-5` | Final Project Release & Sign-off | 0.00 | 44.00 | 44.00 | 44.00 | 44.00 | 0.00 | 0.00 |
+| **Total** | — | **Critical Path Summary** | **44.00** | — | — | — | — | — | **4.11** |
+
+- **Critical Path Duration:** **44.00 working days** (**352.00 hours**)
+- **Critical Path Standard Deviation:** $\sigma_{\text{CP}} = \sqrt{4.1111} = \mathbf{2.03\text{ days}}$ (assuming task independence)
+
+### Detailed COCOMO vs. PERT Reconciliation
+1. **Commercial-Equivalent Effort (COCOMO = 14.65 PM / 2,343.84 hrs):** Models full institutional/commercial software delivery for 5.60 KLOC, including multi-developer coordination (`2.11 FTE`), formal phase-gate reviews, security/load hardening, and production support overhead.
+2. **Academic MVP Effort (PERT = 3.33 PM / 533.33 hrs):** Bottom-up sum of the 18 scoped solo work packages (`WP-01`–`WP-18`) excluding multi-team communication overhead, multi-round enterprise regression cycles, and external viva preparation.
+3. **Key Metric Distinctions:**
+   - **Total Task Effort / Sum of PERT Durations:** `533.33 person-hours` (`66.67 person-days`).
+   - **Dependency-Based Critical Path:** `44.00 working days` (`352.00 hours`) assuming parallel branches run concurrently.
+   - **Resource-Constrained Solo Duration:** `~67 working days` (`~3.05–3.35 months` at 20 days/month) when leveled to `1` human resource (`Shubham Rajput` at 100%).
 
 ## 11. Consistency Check Against Experiment 1
 
