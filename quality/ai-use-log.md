@@ -1,11 +1,5 @@
-# AI-Use Log (BCSE301P Academic Integrity)
+# AI use log
 
-| Item | Details |
-|---|---|
-| **Student** | Shubham Rajput |
-| **Experiments** | Experiment 1 (Process Model Selection) & Experiment 2 (WBS & Estimation) |
-| **What was requested from AI** | Process model comparison, Excel formula automation (`decision-matrix.xlsx`, `cocomo-pert.xlsx`, `wbs-*.xlsx`), `.drawio` XML generation & CLI export, MSPDI XML generation for ProjectLibre, and draft report/viva structuring. |
-| **What AI explained & reviewed** | Explained COCOMO vs. PERT scope differences, 100%-rule verification, and solo-Scrum tailoring. |
-| **Mechanical tasks performed by AI** | Generated editable `.xlsx`, `.csv`, `.drawio`, `.png`, `.pdf`, `.md`, and `.docx` files; executed `draw.io` CLI exports and launched ProjectLibre with `/tmp/project-plan.xml`. |
-| **Student decisions & review status** | All project-specific ratings, weights, scores, KLOC estimates, and PERT `O/M/P` values are marked **PREPARED FOR STUDENT REVIEW** pending Shubham Rajput's confirmation. |
-| **Personal data safeguard** | Registration number (`24BCE0869`) is excluded from public repository docs and placed only in the local submission folder. |
+The user requested automation and review. AI explained process models and estimation methods, drafted project-specific scope, ratings, matrix, backlog, WBS and estimates, and generated editable files. The student replied “everything is ok” on 16 December 2026, accepting the proposed design. AI then found and read the faculty manuals, corrected report detail, created an interchange schedule, imported it into ProjectLibre, saved a native POD and baseline, and exported the actual Gantt PDF. No faculty approval, batch uniqueness, stakeholder meeting or teammate review is claimed. Student viva understanding remains the student's responsibility.
+
+On 16 December 2026, in response to the explicit comparison of the published 16-story/18-package/5.60-KLOC/Scrum baseline and revised 15-story/9-package/2.20-KLOC/hybrid baseline, the user selected “Approve the revised local baseline.” The user also approved continued use of the existing public GitHub repository and offered to complete sign-in. This is student-side review of the baseline choice, not faculty approval or evidence of viva mastery.

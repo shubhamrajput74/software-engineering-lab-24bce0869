@@ -1,0 +1,10 @@
+ID,Title,Process,Product,Geographic,Role,Backlog IDs,Hours,Dependencies,O days,M days,P days,Owner
+WP01,Project plan,Management,Governance,Vellore,Scrum Master,S01-S15,16,,1.0,2.0,3.0,Shubham Rajput
+WP02,Requirements and rules,Requirements,Specification,Vellore,Product Owner,S01-S15,32,WP01,3.0,4.0,5.0,Shubham Rajput
+WP03,Data and architecture design,Design,Architecture,Vellore,Architect,S01-S15,40,WP02,4.0,5.0,6.0,Shubham Rajput
+WP04,Access and catalog,Implementation,Access/Catalog,Vellore,Developer,"S01,S02,S10",56,WP03,6.0,7.0,8.0,Shubham Rajput
+WP05,Booking conflict engine,Implementation,Booking,Vellore,Developer,"S03,S04,S07,S14",72,WP04,8.0,9.0,10.0,Shubham Rajput
+WP06,Maintenance and approval,Implementation,Maintenance/Approval,Vellore,Developer,"S05,S06,S13",64,WP05,7.0,8.0,9.0,Shubham Rajput
+WP07,Notifications and usage,Implementation,Operations,Vellore,Developer,"S08,S09,S11,S12,S15",64,WP06,7.0,8.0,9.0,Shubham Rajput
+WP08,Integration and test,Testing,Quality,Chennai (hypothetical),Quality Lead,S01-S15,72,WP07,8.0,9.0,10.0,Shubham Rajput
+WP09,Deployment and documentation,Deployment,Release,Chennai (hypothetical),DevOps,S01-S15,40,WP08,4.0,5.0,6.0,Shubham Rajput

@@ -1,0 +1,5 @@
+# Student design review — 16 December 2026
+
+The user stated “everything is ok” after receiving the consolidated proposed choices. This is recorded as student approval of the project, six factor ratings, weighted matrix, 15-story backlog and nine-package WBS. Subsequent consistency corrections set the planning size to 2.2 KLOC and aligned PERT to the 456-hour package total. These are transparent planning revisions, not faculty approval. The student should review the final PDF before submission and understand the viva answers. Faculty project approval and batch uniqueness are unverified.
+
+On 16 December 2026, in response to the explicit comparison of the published 16-story/18-package/5.60-KLOC/Scrum baseline and revised 15-story/9-package/2.20-KLOC/hybrid baseline, the user selected “Approve the revised local baseline.” The user also approved continued use of the existing public GitHub repository and offered to complete sign-in. This is student-side review of the baseline choice, not faculty approval or evidence of viva mastery.

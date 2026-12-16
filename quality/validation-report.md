@@ -1,12 +1,23 @@
-# Quality Assurance & Validation Report (Faculty Rubric Audit)
+# Validation report — 16 December 2026
 
-## Assessment Rubric Summary (10 Marks per Experiment)
-- **Preparation & understanding (2):** Complete viva guides (`viva-questions.md`) and theory sections prepared.
-- **Correctness of the model (4):** All 6 characteristics, 6 shortlisted models, `SUMPRODUCT` weights=100, 16 stories, 18 WPs, 100% rule checks (`CHK-01`–`CHK-07` PASS), COCOMO & PERT formulas (`VAL-01`–`VAL-05` PASS).
-- **Effective use of the tool (2):** Native `.xlsx` with live formulas/charts, native `.drawio` + PNG/PDF exports verified visually. **Blocker:** Native ProjectLibre `.pod`, `gantt-chart.pdf`, and GUI screenshots require manual save/capture due to macOS Accessibility/Screen Recording permissions.
-- **Record and viva (2):** Local `.docx` and `.pdf` lab records formatted to A4 academic standard, clearly marked as drafts pending student review.
-
-## Plausible Mark Deduction Risks (To Resolve Before Submission)
-1. **ProjectLibre `.pod` & `gantt-chart.pdf`:** Currently `/tmp/project-plan.xml` is imported in ProjectLibre; student must save `docs/exp2-wbs/project-plan.pod`, level/save baseline, and export `docs/exp2-wbs/gantt-chart.pdf`.
-2. **GitHub Repository, Board & Tags:** Remote repo creation, GitHub Projects board (`Backlog/Sprint/In progress/Review/Done`), and `exp1-final` / `exp2-final` tags await student authorization and review.
-3. **Application Screenshots:** `E1-*` and `E2-*` screenshots require macOS Screen Recording permission or manual capture by the student.
+| Check | Result | Evidence / limitation |
+|---|---|---|
+| Faculty manuals read | PASS | Both manuals, 8 pages each |
+| Experiment 1 characteristics | PASS | Six ratings, each 1–5 |
+| Shortlisted models | PASS | Six |
+| Weight sum | PASS | 100 |
+| Score range and arithmetic | PASS | All 1–5; independent totals tie Incremental and tailored Scrum at 4.20 |
+| Backlog count | PASS | 15 stories |
+| WBS set consistency | PASS | WP01–WP09 exactly once in each editable view |
+| WBS effort size | PASS | Each 16–72 hours |
+| Owner | PASS | One human owner for every package |
+| PERT ranges and coverage | PASS | Nine O≤M≤P triples; nine formula rows; 57 days at 8 hours = 456 hours |
+| Native ProjectLibre plan | PASS | Reimported matching 57-day XML; saved genuine Java-serialized POD |
+| Milestones and baseline | PASS | Four zero-duration reviews; baseline saved after reimport |
+| Actual Gantt PDF | PASS | Three-page PDF reexported from corrected ProjectLibre plan |
+| Network view | PARTIAL | Genuine screenshot captures first visible section; prior import has same topology |
+| Resource histogram | PARTIAL | App view opened; graph remained blank; no success screenshot claimed |
+| Draw.io opening/export | PASS | Four views opened in desktop app and exported as PNG/PDF |
+| GitHub board/remote | BLOCKED | CLI token invalid |
+| Faculty approval and uniqueness | UNVERIFIED | Student must obtain faculty confirmation |
+| Teammate review | NOT APPLICABLE | Individual project; self-check substituted |
