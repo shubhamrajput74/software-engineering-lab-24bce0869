@@ -1,0 +1,24 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Temp / Office lock files
+~$*.docx
+~$*.xlsx
+.~lock.*
+*.tmp
+*.bak
+
+# Local academic submission (kept outside public repo)
+24BCE0869_BCSE301P_Submission/
+*.zip

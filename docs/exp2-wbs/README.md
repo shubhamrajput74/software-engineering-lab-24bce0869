@@ -1,0 +1,161 @@
+# Experiment 2: Work Breakdown Structure and Estimation
+
+| Field | Details |
+|---|---|
+| **Experiment Number** | 2 of 10 |
+| **Experiment Title** | Work Breakdown Structure and Estimation |
+| **Lab Manual Date** | 16 December 2026 *(printed in faculty manual)* |
+| **Actual Execution Date** | 16 December 2026 *(prepared for student review)* |
+| **Course** | BCSE301P — Software Engineering Lab |
+| **Faculty** | Prof. Anil Kumar K, SCOPE, VIT Vellore |
+| **Student** | Shubham Rajput |
+| **Project Mode** | Individual / Solo Project (Team Size: 1) |
+| **Repository** | `BCSE301P-Software-Engineering-Lab` *(local repository initialized; remote URL pending authorization)* |
+| **Git Tag** | `exp2-final` *(pending student review before tagging)* |
+
+---
+
+## 1. Aim
+
+To decompose the **Laboratory Equipment Booking and Conflict Management System** into a Work Breakdown Structure (WBS) in four views — **product-based, process-based, geographic-based, and role-based** — satisfying the 100% rule; to estimate effort, duration, staffing, and cost using **Basic COCOMO (organic mode)** and **three-point PERT**; and to build a resource-leveled schedule with dependencies, milestones, critical path, and baseline in **ProjectLibre**.
+
+---
+
+## 2. Tools Used
+
+| Tool | Purpose | Version / Status |
+|---|---|---|
+| **draw.io Desktop** | Native `.drawio` WBS trees and high-resolution PNG/PDF exports | `v32.8.8` (macOS ARM64) |
+| **Microsoft Excel** / `openpyxl` | WBS dictionary (`wbs-dictionary.xlsx`), 100%-rule cross-reference (`wbs-cross-reference.xlsx`), COCOMO & PERT workbook (`cocomo-pert.xlsx`) | Microsoft Excel / `openpyxl 3.1.5` |
+| **ProjectLibre** | Native `.pod` schedule, Gantt chart, resource sheet, network diagram, critical path, baseline | `ProjectLibre 1.9.8` |
+| **Git & GitHub CLI (`gh`)** | Version control, branches, tagging | `git 2.15.0`, `gh 2.102.0` |
+
+---
+
+## 3. Brief Theory
+
+A **Work Breakdown Structure (WBS)** is a deliverable-oriented hierarchical decomposition of the total project scope into manageable **work packages** (typically 8–80 hours each) with a single accountable owner. The **100% rule** mandates that the sum of child elements at every level equals 100% of the parent scope—neither omitting required work nor adding out-of-scope work.
+
+**Basic COCOMO (Organic Mode)** provides a macro-level, top-down estimate for small teams on familiar problems using estimated thousands of lines of code ($\text{KLOC}$):
+
+$$E = 2.4 \times (\text{KLOC})^{1.05} \text{ person-months}, \quad D = 2.5 \times E^{0.38} \text{ months}, \quad \text{Staff} = \frac{E}{D}$$
+
+**Three-Point PERT Estimation** provides a micro-level, bottom-up task estimate using Optimistic ($O$), Most Likely ($M$), and Pessimistic ($P$) durations:
+
+$$T_e = \frac{O + 4M + P}{6}, \quad \sigma = \frac{P - O}{6}, \quad \text{Variance} = \sigma^2$$
+
+---
+
+## 4. The Four WBS Classifications
+
+1. **Product-Based WBS (`wbs-product.drawio`):** Organizes the 18 work packages under 6 system deliverables (`1 Equipment Catalog & Inventory`, `2 Reservation & Conflict Engine`, `3 Approval & Usage Tracking`, `4 Maintenance Block Management`, `5 Notifications, Access & Reporting`, `6 Project Mgmt, Design, QA & Deploy`).
+2. **Process-Based WBS (`wbs-process.drawio`):** Reorganizes the exact same 18 work packages by SDLC phase (`1 Project Management`, `2 Requirements`, `3 Design`, `4 Implementation`, `5 Testing`, `6 Deployment`).
+3. **Geographic-Based WBS (`wbs-geographic.drawio`):** Uses a **clearly documented hypothetical planning classification** (`1 Vellore`: planning, design & core dev; `2 Chennai`: testing, integration, UAT & deployment). *Disclosure: Shubham Rajput is a solo student; this classification does not represent two physical teams.*
+4. **Role-Based WBS (`wbs-role.drawio`):** Reorganizes the same 18 work packages by functional responsibility (`1 Product Owner`, `2 Architect`, `3 Developer`, `4 Quality Lead`, `5 Scrum Master`, `6 DevOps`), all performed by **Shubham Rajput**.
+
+---
+
+## 5. Procedure Followed
+
+1. Derived **18 canonical work packages (`WP-01`–`WP-18`)** from Experiment 1's 16 user stories (`US-01`–`US-16`), ensuring every work package falls within 16.0–50.7 hours (inside the 8–80 hour guideline).
+2. Built all four 3-level WBS diagrams in draw.io (`wbs-*.drawio`) and exported high-resolution PNG and PDF files in `diagrams/`.
+3. Documented all 18 work packages in [wbs-dictionary.xlsx](wbs-dictionary.xlsx) and programmatically verified the 100% rule in [wbs-cross-reference.xlsx](wbs-cross-reference.xlsx).
+4. Estimated system size (**5.60 KLOC** across 6 modules + core) and computed Basic COCOMO and Three-Point PERT in [cocomo-pert.xlsx](cocomo-pert.xlsx).
+5. Imported the WBS, PERT durations, finish-to-start dependencies, 5 zero-duration milestones, and single resource (`Shubham Rajput`) into ProjectLibre (`1.9.8`) to produce the schedule.
+
+---
+
+## 6. WBS Diagrams (Four Views)
+
+![Figure 1: Product-Based WBS](diagrams/wbs-product.png)
+*Figure 1: Three-level Product-Based WBS (`wbs-product.drawio`) covering all 18 canonical work packages across 6 deliverable branches.*
+
+![Figure 2: Process-Based WBS](diagrams/wbs-process.png)
+*Figure 2: Three-level Process-Based WBS (`wbs-process.drawio`) organizing the same 18 work packages across 6 SDLC phases.*
+
+![Figure 3: Geographic-Based WBS](diagrams/wbs-geographic.png)
+*Figure 3: Three-level Geographic-Based WBS (`wbs-geographic.drawio`) using hypothetical Vellore/Chennai planning classification for solo student Shubham Rajput.*
+
+![Figure 4: Role-Based WBS](diagrams/wbs-role.png)
+*Figure 4: Three-level Role-Based WBS (`wbs-role.drawio`) mapping functional responsibilities—all executed by Shubham Rajput.*
+
+---
+
+## 7. WBS Dictionary & 100% Rule Verification
+
+All 18 work packages are documented in [wbs-dictionary.xlsx](wbs-dictionary.xlsx) with ID, outline number, title, description, deliverable, owner (`Shubham Rajput`), functional role, measurable acceptance criteria, dependencies, effort (days & hours), and related backlog stories.
+
+Cross-view consistency and the **100% rule** are verified in [wbs-cross-reference.xlsx](wbs-cross-reference.xlsx) (`100% Rule Verification` sheet):
+- **CHK-01 to CHK-04:** Exactly **18** work packages in Product, Process, Geographic, and Role views — **PASS**.
+- **CHK-05:** Single unique actual owner (`Shubham Rajput`) across all 18 work packages — **PASS**.
+- **CHK-06:** All 18 work packages fall within 8–80 hours (min: 16.0 hrs, max: 50.7 hrs) — **PASS**.
+- **CHK-07:** Total effort is identical across all four views (**67.50 days = 540.0 hours**) — **PASS**.
+
+---
+
+## 8. Basic COCOMO Estimation (Organic Mode)
+
+*(System size is an **estimated** 5,600 LOC = **5.60 KLOC**, not measured source code.)*
+
+| Module | Expected Technology | Est. LOC | Rationale |
+|---|---|---:|---|
+| M1: Equipment Catalog & Inventory | Python/FastAPI + React/TS + PostgreSQL | 850 | CRUD endpoints, schema, search/filter UI |
+| M2: Reservation & Atomic Conflict Engine | PostgreSQL Exclusion/Locks + Python + UI | 1,350 | Calendar timeline, interval-overlap & cooldown logic |
+| M3: Approval Workflow & Usage Tracking | Python/FastAPI + React/TS | 800 | Approval queue, check-in/out & condition audit log |
+| M4: Maintenance Block & Preemption | Python/FastAPI + React/TS | 950 | Maintenance scheduling, status control, preemption cascade |
+| M5: External Notification Adapter | Python Async Worker + SMTP/Webhook | 550 | Event dispatcher, retry queue, email templates |
+| M6: RBAC & Utilization Analytics | JWT/RBAC Middleware + Reporting UI | 700 | 4-role guards, date-range utilization reports |
+| CORE: Config, Migrations & Test Harness | Alembic + Pytest | 400 | Bootstrap, migrations, concurrency test fixtures |
+| **Total** | — | **5,600 (5.60 KLOC)** | — |
+
+### COCOMO Calculations (Organic Mode)
+
+- **Effort ($E$):** $2.4 \times 5.60^{1.05} = \mathbf{14.66\text{ person-months}}$
+- **Nominal Duration ($D$):** $2.5 \times 14.66^{0.38} = \mathbf{6.93\text{ months}}$
+- **Average Staffing ($\text{Staff}$):** $14.66 / 6.93 = \mathbf{2.11\text{ FTE persons}}$
+- **Solo-Equivalent Duration (Team Size = 1):** $14.66 / 1 = \mathbf{14.66\text{ months}}$
+- **Theoretical Labor Cost (at ₹60,000 / person-month):** $14.66 \times 60,000 = \mathbf{₹8,79,412}$ *(theoretical project labor benchmark, not actual student expenditure)*
+
+*COCOMO vs. Solo Schedule:* The nominal staffing formula yields 2.11 full-time people; we do not alter COCOMO constants to force Staff = 1. Instead, we note that with one student (Team Size = 1), the resource-constrained calendar duration expands accordingly.
+
+---
+
+## 9. Three-Point PERT Estimation
+
+All 18 work packages are calculated in [cocomo-pert.xlsx](cocomo-pert.xlsx) (`PERT Estimation` sheet).
+
+### Worked PERT Example (`WP-05`: Atomic Conflict & Cooldown Engine)
+- $O = 4\text{ days}$, $M = 6\text{ days}$, $P = 10\text{ days}$
+- $T_e = \frac{4 + 4(6) + 10}{6} = \frac{38}{6} = \mathbf{6.33\text{ days}}$ (**50.7 hours** at 8 hrs/day)
+- $\sigma = \frac{10 - 4}{6} = \mathbf{1.00\text{ day}}$, $\text{Variance} = \sigma^2 = \mathbf{1.00}$
+
+### Portfolio PERT Summary
+- **Total Expected Effort:** $\sum T_e = \mathbf{67.50\text{ person-days}}$ (**540.0 hours** $\approx \mathbf{3.07\text{ person-months}}$ at 22 working days/month)
+- **Portfolio Standard Deviation:** $\sigma_{\text{total}} = \sqrt{\sum \sigma_i^2} = \mathbf{2.66\text{ days}}$
+- **PERT-Equivalent Theoretical Cost (at ₹60,000/month):** $3.07 \times 60,000 = \mathbf{₹1,84,091}$
+- **COCOMO vs. PERT Reconciliation:** Top-down COCOMO (14.66 PM) models full commercial/institutional lifecycle overhead for 5.60 KLOC, whereas bottom-up PERT (3.07 PM) sums focused solo MVP work packages.
+
+---
+
+## 10. ProjectLibre Schedule, Critical Path & Resource Leveling
+
+- **Configuration:** Planned start `2027-01-04`, Standard calendar (8 hrs/day, 5 days/week), single human resource `Shubham Rajput` (100% Max Units).
+- **Milestones (0-day duration):** `MS-1` Requirements & Design Baseline; `MS-2` Sprint 1 Review; `MS-3` Sprint 2 Review; `MS-4` Sprint 3 Review; `MS-5` Final Project Release & Sign-off.
+- **Dependency-Based Critical Path:** `WP-13 → WP-14 → WP-15 → WP-01 → WP-03 → WP-04 → WP-05 → WP-09 → WP-10 → WP-17 → WP-18` (~38.0 days if parallel branches ran simultaneously).
+- **Solo-Resource Leveling:** Because `Shubham Rajput` cannot work >100% on parallel branches (`WP-02`, `WP-03`, `WP-08`, `WP-11`), leveling sequences parallel tasks to keep daily utilization $\le 100\%$, resulting in a solo-leveled duration of **~68 working days (~3.1 months)**.
+
+---
+
+## 11. Consistency Check Against Experiment 1
+
+- **Project Title & Scope:** Identical (`Laboratory Equipment Booking and Conflict Management System`, modules `M1`–`M6`).
+- **Actors & Owner:** Same 4 human actors + external Notification Service; single actual owner `Shubham Rajput`.
+- **Backlog Traceability:** All 16 Experiment 1 user stories (`US-01`–`US-16`) map directly to `WP-01`–`WP-18` in `wbs-cross-reference.xlsx`.
+
+---
+
+## 12. Result & AI-Use Declaration
+
+The project was decomposed into 18 canonical work packages across four WBS views satisfying the 100% rule (`wbs-*.drawio`, `wbs-dictionary.xlsx`, `wbs-cross-reference.xlsx`), estimated using Organic COCOMO (**5.60 KLOC → 14.66 PM, 6.93 months, 2.11 FTE, ₹8,79,412**) and Three-Point PERT (**67.50 days / 540.0 hours, $\sigma_{\text{total}} = 2.66$ days**), and prepared for ProjectLibre scheduling (`project-plan.pod` / `gantt-chart.pdf`).
+
+**AI-Use Declaration:** AI assisted with structuring the draw.io XML layouts, Excel formula templates (`cocomo-pert.xlsx`, `wbs-cross-reference.xlsx`), and report formatting. All KLOC, PERT `O/M/P` estimates, and schedule decisions are marked for final student review by Shubham Rajput.
