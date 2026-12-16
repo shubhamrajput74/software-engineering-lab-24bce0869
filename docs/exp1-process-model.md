@@ -10,7 +10,7 @@
 | **Faculty** | Prof. Anil Kumar K, SCOPE, VIT Vellore |
 | **Student** | Shubham Rajput |
 | **Project Mode** | Individual / Solo Project (Team Size: 1) |
-| **Repository** | Local repository `BCSE301P-Software-Engineering-Lab` *(remote URL pending authorization)* |
+| **Repository** | `https://github.com/shubhamrajput74/software-engineering-lab-24bce0869` *(remote configured; push pending auth)* |
 | **Git Tag** | `exp1-final` *(pending student review before tagging)* |
 
 ---
@@ -189,7 +189,7 @@ The characteristics of the **Laboratory Equipment Booking and Conflict Managemen
 
 ## Repository Link & Tag
 
-- **Repository:** `BCSE301P-Software-Engineering-Lab` *(local repository initialized; remote creation pending authorization)*
+- **Repository:** `https://github.com/shubhamrajput74/software-engineering-lab-24bce0869` *(remote configured; push pending auth)*
 - **Target Tag:** `exp1-final` *(to be applied after student review)*
 
 ## AI-Use Declaration

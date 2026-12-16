@@ -10,7 +10,7 @@
 | **Faculty** | Prof. Anil Kumar K, SCOPE, VIT Vellore |
 | **Student** | Shubham Rajput |
 | **Project Mode** | Individual / Solo Project (Team Size: 1) |
-| **Repository** | `BCSE301P-Software-Engineering-Lab` *(local repository initialized; remote URL pending authorization)* |
+| **Repository** | `https://github.com/shubhamrajput74/software-engineering-lab-24bce0869` *(remote configured; push pending auth)* |
 | **Git Tag** | `exp2-final` *(pending student review before tagging)* |
 
 ---
@@ -89,7 +89,7 @@ Cross-view consistency and the **100% rule** are verified in [wbs-cross-referenc
 - **CHK-01 to CHK-04:** Exactly **18** work packages in Product, Process, Geographic, and Role views — **PASS**.
 - **CHK-05:** Single unique actual owner (`Shubham Rajput`) across all 18 work packages — **PASS**.
 - **CHK-06:** All 18 work packages fall within 8–80 hours (min: 16.0 hrs, max: 50.7 hrs) — **PASS**.
-- **CHK-07:** Total effort is identical across all four views (**67.50 days = 540.0 hours**) — **PASS**.
+- **CHK-07:** Total effort is identical across all four views (**66.67 days = 533.33 hours**) — **PASS**.
 
 ---
 
@@ -110,11 +110,11 @@ Cross-view consistency and the **100% rule** are verified in [wbs-cross-referenc
 
 ### COCOMO Calculations (Organic Mode)
 
-- **Effort ($E$):** $2.4 \times 5.60^{1.05} = \mathbf{14.66\text{ person-months}}$
-- **Nominal Duration ($D$):** $2.5 \times 14.66^{0.38} = \mathbf{6.93\text{ months}}$
-- **Average Staffing ($\text{Staff}$):** $14.66 / 6.93 = \mathbf{2.11\text{ FTE persons}}$
-- **Solo-Equivalent Duration (Team Size = 1):** $14.66 / 1 = \mathbf{14.66\text{ months}}$
-- **Theoretical Labor Cost (at ₹60,000 / person-month):** $14.66 \times 60,000 = \mathbf{₹8,79,412}$ *(theoretical project labor benchmark, not actual student expenditure)*
+- **Effort ($E$):** $2.4 \times 5.60^{1.05} = \mathbf{14.65\text{ person-months}}$
+- **Nominal Duration ($D$):** $2.5 \times 14.65^{0.38} = \mathbf{6.93\text{ months}}$
+- **Average Staffing ($\text{Staff}$):** $14.65 / 6.93 = \mathbf{2.11\text{ FTE persons}}$
+- **Solo-Equivalent Duration (Team Size = 1):** $14.65 / 1 = \mathbf{14.65\text{ months}}$
+- **Theoretical Labor Cost (at ₹60,000 / person-month):** $14.65 \times 60,000 = \mathbf{₹8,78,941.40}$ *(theoretical project labor benchmark, not actual student expenditure)*
 
 *COCOMO vs. Solo Schedule:* The nominal staffing formula yields 2.11 full-time people; we do not alter COCOMO constants to force Staff = 1. Instead, we note that with one student (Team Size = 1), the resource-constrained calendar duration expands accordingly.
 
@@ -130,10 +130,10 @@ All 18 work packages are calculated in [cocomo-pert.xlsx](cocomo-pert.xlsx) (`PE
 - $\sigma = \frac{10 - 4}{6} = \mathbf{1.00\text{ day}}$, $\text{Variance} = \sigma^2 = \mathbf{1.00}$
 
 ### Portfolio PERT Summary
-- **Total Expected Effort:** $\sum T_e = \mathbf{67.50\text{ person-days}}$ (**540.0 hours** $\approx \mathbf{3.07\text{ person-months}}$ at 22 working days/month)
-- **Portfolio Standard Deviation:** $\sigma_{\text{total}} = \sqrt{\sum \sigma_i^2} = \mathbf{2.66\text{ days}}$
-- **PERT-Equivalent Theoretical Cost (at ₹60,000/month):** $3.07 \times 60,000 = \mathbf{₹1,84,091}$
-- **COCOMO vs. PERT Reconciliation:** Top-down COCOMO (14.66 PM) models full commercial/institutional lifecycle overhead for 5.60 KLOC, whereas bottom-up PERT (3.07 PM) sums focused solo MVP work packages.
+- **Total Expected Effort:** $\sum T_e = \mathbf{66.67\text{ person-days}}$ (**533.33 hours** $\approx \mathbf{3.03\text{ person-months}}$ at 22 working days/month)
+- **Portfolio Standard Deviation:** $\sigma_{\text{total}} = \sqrt{\sum \sigma_i^2} = \mathbf{2.03 (critical path; portfolio 2.42)\text{ days}}$
+- **PERT-Equivalent Theoretical Cost (at ₹60,000/month):** $3.03 \times 60,000 = \mathbf{₹1,81,818.18}$
+- **COCOMO vs. PERT Reconciliation:** Top-down COCOMO (14.65 PM) models full commercial/institutional lifecycle overhead for 5.60 KLOC, whereas bottom-up PERT (3.03 PM) sums focused solo MVP work packages.
 
 ---
 
@@ -141,8 +141,8 @@ All 18 work packages are calculated in [cocomo-pert.xlsx](cocomo-pert.xlsx) (`PE
 
 - **Configuration:** Planned start `2027-01-04`, Standard calendar (8 hrs/day, 5 days/week), single human resource `Shubham Rajput` (100% Max Units).
 - **Milestones (0-day duration):** `MS-1` Requirements & Design Baseline; `MS-2` Sprint 1 Review; `MS-3` Sprint 2 Review; `MS-4` Sprint 3 Review; `MS-5` Final Project Release & Sign-off.
-- **Dependency-Based Critical Path:** `WP-13 → WP-14 → WP-15 → WP-01 → WP-03 → WP-04 → WP-05 → WP-09 → WP-10 → WP-17 → WP-18` (~38.0 days if parallel branches ran simultaneously).
-- **Solo-Resource Leveling:** Because `Shubham Rajput` cannot work >100% on parallel branches (`WP-02`, `WP-03`, `WP-08`, `WP-11`), leveling sequences parallel tasks to keep daily utilization $\le 100\%$, resulting in a solo-leveled duration of **~68 working days (~3.1 months)**.
+- **Dependency-Based Critical Path:** `WP-13 → WP-14 → WP-15 → WP-01 → WP-03 → WP-04 → WP-05 → WP-09 → WP-10 → WP-17 → WP-18` (43.00 days if parallel branches ran simultaneously).
+- **Solo-Resource Leveling:** Because `Shubham Rajput` cannot work >100% on parallel branches (`WP-02`, `WP-03`, `WP-08`, `WP-11`), leveling sequences parallel tasks to keep daily utilization $\le 100\%$, resulting in a solo-leveled duration of **~67 working days (~3.05 months)**.
 
 ---
 
@@ -156,6 +156,6 @@ All 18 work packages are calculated in [cocomo-pert.xlsx](cocomo-pert.xlsx) (`PE
 
 ## 12. Result & AI-Use Declaration
 
-The project was decomposed into 18 canonical work packages across four WBS views satisfying the 100% rule (`wbs-*.drawio`, `wbs-dictionary.xlsx`, `wbs-cross-reference.xlsx`), estimated using Organic COCOMO (**5.60 KLOC → 14.66 PM, 6.93 months, 2.11 FTE, ₹8,79,412**) and Three-Point PERT (**67.50 days / 540.0 hours, $\sigma_{\text{total}} = 2.66$ days**), and prepared for ProjectLibre scheduling (`project-plan.pod` / `gantt-chart.pdf`).
+The project was decomposed into 18 canonical work packages across four WBS views satisfying the 100% rule (`wbs-*.drawio`, `wbs-dictionary.xlsx`, `wbs-cross-reference.xlsx`), estimated using Organic COCOMO (**5.60 KLOC → 14.65 PM, 6.93 months, 2.11 FTE, ₹8,78,941.40**) and Three-Point PERT (**66.67 days / 533.33 hours, $\sigma_{\text{total}} = 2.03 (critical path; portfolio 2.42)$ days**), and prepared for ProjectLibre scheduling (`project-plan.pod` / `gantt-chart.pdf`).
 
 **AI-Use Declaration:** AI assisted with structuring the draw.io XML layouts, Excel formula templates (`cocomo-pert.xlsx`, `wbs-cross-reference.xlsx`), and report formatting. All KLOC, PERT `O/M/P` estimates, and schedule decisions are marked for final student review by Shubham Rajput.
